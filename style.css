@@ -1,0 +1,31 @@
+html, body {
+  background: #191919;
+  margin: 0;
+  padding: 0;
+}
+
+.carrusel {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 16px;
+  background: #191919;
+  scrollbar-width: none;
+}
+
+.carrusel::-webkit-scrollbar {
+  display: none;
+}
+
+.slide {
+  flex: 0 0 88%;
+  scroll-snap-align: start;
+  background: #191919;
+}
+
+.slide img {
+  width: 100%;
+  border-radius: 14px;
+  display: block;
+}
